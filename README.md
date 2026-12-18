@@ -33,3 +33,12 @@ Business Insight 360 is an interactive Power BI dashboard designed to analyze bu
 - Data Visualization
 - Interactive Dashboard Design
 
+
+## 📊 Power BI Dashboard
+
+The complete Power BI dashboard file is available below.
+
+**[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1cKUtO0OBYTkMat7fx3GSOYfOHR9CkMHA/view?usp=sharing)**
+
+Note: Download the file and open it using Microsoft Power BI Desktop.
+
